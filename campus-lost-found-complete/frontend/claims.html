@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Claims | CampusFind</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="logo" href="index.html">
+            Campus<span>Find</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report-item.html">Report</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <section class="panel">
+
+            <h1>Submit a recovery claim</h1>
+
+            <p class="muted">
+                Choose the listing and explain details only
+                the real owner is likely to know.
+            </p>
+
+            <form id="claimForm">
+
+                <div class="form-group">
+
+                    <label>Item listing</label>
+
+                    <select id="claimItem" required>
+
+                        <option value="">
+                            Loading items...
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Proof of ownership</label>
+
+                    <textarea
+                        id="proof"
+                        rows="4"
+                        minlength="10"
+                        required
+                        placeholder="Describe unique marks, contents, serial number or other proof"
+                    ></textarea>
+
+                </div>
+
+                <button class="btn">
+                    Submit claim
+                </button>
+
+                <p id="claimMessage" class="message"></p>
+
+            </form>
+
+        </section>
+
+        <div class="section-head">
+
+            <h2>My claims and status</h2>
+
+        </div>
+
+        <section id="claimsList" class="grid"></section>
+
+    </main>
+
+    <footer>
+        CampusFind | Sai University
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/claims.js"></script>
+
+</body>
+</html>

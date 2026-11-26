@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CampusFind | Sai University</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="logo" href="index.html">
+            Campus<span>Find</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report-item.html">Report Item</a>
+            <a href="claims.html">Claims</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <h1>Lost something on campus?</h1>
+
+            <p>
+                CampusFind helps the Sai University community report
+                lost belongings, share found items and safely reconnect
+                them with their owners.
+            </p>
+
+            <div class="actions">
+                <a class="btn secondary" href="report-item.html">
+                    Report an Item
+                </a>
+
+                <a class="btn" href="register.html">
+                    Join CampusFind
+                </a>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Find an item</h2>
+
+            <form id="searchForm">
+
+                <div class="filters">
+
+                    <input
+                        id="searchInput"
+                        placeholder="Search item, details or keyword"
+                    >
+
+                    <select id="categoryFilter">
+                        <option value="">All categories</option>
+                        <option>Electronics</option>
+                        <option>Accessories</option>
+                        <option>Documents</option>
+                        <option>Bags</option>
+                        <option>Books</option>
+                        <option>Clothing</option>
+                        <option>Other</option>
+                    </select>
+
+                    <input
+                        id="locationFilter"
+                        placeholder="Campus location"
+                    >
+
+                    <select id="typeFilter">
+                        <option value="">Lost and Found</option>
+                        <option>Lost</option>
+                        <option>Found</option>
+                    </select>
+
+                    <button>Search</button>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="btn dark"
+                    id="clearSearch"
+                >
+                    Clear filters
+                </button>
+
+            </form>
+
+        </section>
+
+        <div class="section-head">
+
+            <h2>Recently reported items</h2>
+
+            <a href="report-item.html">
+                Add a report →
+            </a>
+
+        </div>
+
+        <section id="itemList" class="grid">
+
+            <div class="empty">
+                Loading listings...
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        CampusFind · Sai University · Campus Lost and Found Portal
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

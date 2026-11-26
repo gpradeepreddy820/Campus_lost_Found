@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin dashboard | CampusFind</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="logo" href="index.html">
+            Campus<span>Find</span> Admin
+        </a>
+
+        <nav>
+            <a href="index.html">Public portal</a>
+
+            <button id="logoutBtn" class="small-btn">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <h1>Administrator dashboard</h1>
+
+        <p class="muted">
+            Manage Sai University lost and found listings,
+            review recovery claims and monitor portal activity.
+        </p>
+
+        <section id="stats" class="stats">
+
+            <div class="empty">
+                Loading statistics...
+            </div>
+
+        </section>
+
+        <div class="section-head">
+
+            <h2>All item listings</h2>
+
+        </div>
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Item</th>
+                        <th>Type</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="adminItems"></tbody>
+
+            </table>
+
+        </div>
+
+        <div class="section-head">
+
+            <h2>Claim review</h2>
+
+        </div>
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Item</th>
+                        <th>Claimant</th>
+                        <th>Ownership proof</th>
+                        <th>Status</th>
+                        <th>Review</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="adminClaims"></tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <footer>
+        CampusFind Administration | Sai University
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report item | CampusFind</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="logo" href="index.html">
+            Campus<span>Find</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="claims.html">Claims</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <section class="panel">
+
+            <h1>Report a lost or found item</h1>
+
+            <p class="muted">
+                Please provide accurate details to help identify the item.
+            </p>
+
+            <form id="reportForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label>Report type</label>
+
+                        <select id="reportType" required>
+                            <option value="">Choose</option>
+                            <option>Lost</option>
+                            <option>Found</option>
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Item name</label>
+
+                        <input
+                            id="itemName"
+                            required
+                            minlength="2"
+                            placeholder="Black wallet"
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Category</label>
+
+                        <select id="itemCategory" required>
+                            <option value="">Choose</option>
+                            <option>Electronics</option>
+                            <option>Accessories</option>
+                            <option>Documents</option>
+                            <option>Bags</option>
+                            <option>Books</option>
+                            <option>Clothing</option>
+                            <option>Other</option>
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Campus location</label>
+
+                        <input
+                            id="itemLocation"
+                            required
+                            placeholder="Library, cafeteria, block..."
+                        >
+
+                    </div>
+
+                    <div class="form-group full">
+
+                        <label>Description</label>
+
+                        <textarea
+                            id="itemDescription"
+                            rows="4"
+                            minlength="10"
+                            required
+                            placeholder="Colour, brand and identifying details"
+                        ></textarea>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Date of loss or discovery</label>
+
+                        <input
+                            id="itemDate"
+                            type="date"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Photo (optional, max 5 MB)</label>
+
+                        <input
+                            id="itemImage"
+                            type="file"
+                            accept="image/*"
+                        >
+
+                        <img
+                            id="imagePreview"
+                            hidden
+                            style="max-width:180px; margin-top:10px; border-radius:8px"
+                            alt="Preview"
+                        >
+
+                    </div>
+
+                </div>
+
+                <button class="btn">
+                    Submit report
+                </button>
+
+                <p id="reportMessage" class="message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        CampusFind | Sai University
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/report.js"></script>
+
+</body>
+</html>

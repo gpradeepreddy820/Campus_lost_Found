@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student dashboard | CampusFind</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="logo" href="index.html">
+            Campus<span>Find</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report-item.html">Report item</a>
+            <a href="claims.html">Claims</a>
+
+            <button id="logoutBtn" class="small-btn">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <div class="section-head">
+
+            <h1 id="welcome">
+                My dashboard
+            </h1>
+
+            <a class="btn" href="report-item.html">
+                + Report item
+            </a>
+
+        </div>
+
+        <div class="section-head">
+
+            <h2>My listings</h2>
+
+        </div>
+
+        <section id="myItems" class="grid"></section>
+
+        <div class="section-head">
+
+            <h2>My claims</h2>
+
+            <a href="claims.html">
+                Submit a claim
+            </a>
+
+        </div>
+
+        <section id="myClaims" class="grid"></section>
+
+    </main>
+
+    <footer>
+        CampusFind | Sai University
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
