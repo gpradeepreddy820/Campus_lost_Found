@@ -33,7 +33,7 @@ A responsive full-stack lost-and-found portal built with HTML, CSS, JavaScript, 
    ```powershell
    npm run dev
    ```
-6. Open **http://localhost:5000** in your browser.
+6. Open **https://campus-lost-found-sai-university.onrender.com/** in your browser.
 
 The Express server serves the frontend, so use the above URL rather than opening HTML files directly.
 
